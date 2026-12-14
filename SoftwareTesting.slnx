@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Lab01.Core/Lab01.Core.csproj" />
   <Project Path="Lab01.Tests/Lab01.Tests.csproj" />
+  <Project Path="Lab02.Core/Lab02.Core.csproj" />
+  <Project Path="Lab02.Tests/Lab02.Tests.csproj" />
 </Solution>
