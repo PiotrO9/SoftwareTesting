@@ -5,4 +5,6 @@
   <Project Path="Lab02.Tests/Lab02.Tests.csproj" />
   <Project Path="Lab03.Core/Lab03.Core.csproj" />
   <Project Path="Lab03.Tests/Lab03.Tests.csproj" />
+  <Project Path="Lab04.Core/Lab04.Core.csproj" />
+  <Project Path="Lab04.Tests/Lab04.Tests.csproj" />
 </Solution>
