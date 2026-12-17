@@ -7,4 +7,6 @@
   <Project Path="Lab03.Tests/Lab03.Tests.csproj" />
   <Project Path="Lab04.Core/Lab04.Core.csproj" />
   <Project Path="Lab04.Tests/Lab04.Tests.csproj" />
+  <Project Path="Nauka01.Core/Nauka01.Core.csproj" Id="7d8ac948-a5ea-4620-8494-b7075e9d5468" />
+  <Project Path="Nauka01.Testy/Nauka01.Testy.csproj" Id="c0695e1d-dab5-46cb-9650-dc7e5e83abc2" />
 </Solution>
