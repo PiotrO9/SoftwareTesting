@@ -11,4 +11,6 @@
   <Project Path="Nauka01.Testy/Nauka01.Testy.csproj" Id="c0695e1d-dab5-46cb-9650-dc7e5e83abc2" />
   <Project Path="Nauka02.Core/Nauka02.Core.csproj" Id="85870d8c-6297-4496-a3af-4da7686bd741" />
   <Project Path="Nauka02.Testy/Nauka02.Testy.csproj" Id="dd900251-6463-4be5-8cbd-624c8bbacbd9" />
+  <Project Path="Nauka03.Core/Nauka03.Core.csproj" Id="e4b2cae8-58f3-47d3-88bc-de718ba8b054" />
+  <Project Path="Nauka03.Testy/Nauka03.Testy.csproj" Id="42a313c1-7f0c-41c2-8ae1-260d50591db4" />
 </Solution>
